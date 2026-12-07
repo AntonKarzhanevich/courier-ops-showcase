@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Courier Ops — the fleet average is not your pocket</title>
+  <meta name="description" content="Pet project: a courier's own shift facts. Odometer, order screens, fuel, and a wallet that is not the same number as gross earnings.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header>
+      <p class="brand">Courier Ops</p>
+      <p class="kind">Pet project</p>
+    </header>
+
+    <section class="hero">
+      <h1>The fleet average is not your pocket.</h1>
+      <p class="support">A personal record of the shift: odometer, order screens, fuel, and a reconcile that keeps earnings and the wallet as two different facts.</p>
+      <a class="cta" href="https://github.com/AntonKarzhanevich/courier-ops-showcase">View on GitHub</a>
+    </section>
+
+    <figure class="diagram">
+      <svg viewBox="0 0 440 650" role="img" aria-labelledby="flow-title flow-desc">
+        <title id="flow-title">Shift ritual to pocket metrics</title>
+        <desc id="flow-desc">One line runs through odometer, order screens, fuel, and reconcile, then splits into earnings and wallet, which are not the same fact.</desc>
+
+        <path d="M156 20 V400" fill="none" stroke="#e6a23c" stroke-width="4" stroke-linecap="round"/>
+        <path d="M156 400 C156 468 96 492 96 536" fill="none" stroke="#f3ecdf" stroke-width="3" stroke-linecap="round"/>
+        <path d="M156 400 C156 468 328 492 328 536" fill="none" stroke="#e25b3a" stroke-width="3" stroke-linecap="round"/>
+
+        <g font-family="Consolas, Cascadia Mono, ui-monospace, monospace" fill="#e6a23c" font-size="13">
+          <text x="132" y="60" text-anchor="end">01</text>
+          <text x="132" y="160" text-anchor="end">02</text>
+          <text x="132" y="260" text-anchor="end">03</text>
+          <text x="132" y="360" text-anchor="end">04</text>
+        </g>
+
+        <g fill="#101418" stroke="#e6a23c" stroke-width="3">
+          <circle cx="156" cy="56" r="7"/>
+          <circle cx="156" cy="156" r="7"/>
+          <circle cx="156" cy="256" r="7"/>
+          <circle cx="156" cy="356" r="7"/>
+        </g>
+        <circle cx="96" cy="536" r="6" fill="#101418" stroke="#f3ecdf" stroke-width="3"/>
+        <circle cx="328" cy="536" r="6" fill="#101418" stroke="#e25b3a" stroke-width="3"/>
+
+        <g font-family="Palatino Linotype, Palatino, Georgia, serif" fill="#f3ecdf" font-size="22">
+          <text x="184" y="62">Odometer</text>
+          <text x="184" y="162">Order screens</text>
+          <text x="184" y="262">Fuel</text>
+          <text x="184" y="362">Reconcile</text>
+        </g>
+        <g font-family="Consolas, Cascadia Mono, ui-monospace, monospace" fill="#c4baab" font-size="13">
+          <text x="184" y="84">kilometers on the car</text>
+          <text x="184" y="184">what the offer showed</text>
+          <text x="184" y="284">paid at the pump</text>
+          <text x="184" y="384">one line for the shift</text>
+        </g>
+
+        <g font-family="Palatino Linotype, Palatino, Georgia, serif" font-size="20" fill="#f3ecdf">
+          <text x="96" y="572" text-anchor="middle">Earnings</text>
+          <text x="328" y="572" text-anchor="middle">Wallet</text>
+        </g>
+        <text x="212" y="578" text-anchor="middle" fill="#e25b3a" font-family="Palatino Linotype, Palatino, Georgia, serif" font-size="34">≠</text>
+        <g font-family="Consolas, Cascadia Mono, ui-monospace, monospace" fill="#c4baab" font-size="13">
+          <text x="96" y="594" text-anchor="middle">gross</text>
+          <text x="328" y="594" text-anchor="middle">what is left</text>
+          <text x="212" y="632" text-anchor="middle">not the same fact</text>
+        </g>
+      </svg>
+    </figure>
+  </div>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "label": "DEMO",
+  "disclaimer": "Synthetic round numbers. Screens, fuel, and wallet delta are the observed inputs. commission_rate_bps is a what-if, not an observed fee and not an official aggregator tariff. Amounts are demo units, not a real wallet.",
+  "commission_rate_bps": 500,
+  "days": [
+    {
+      "id": "demo-day-1",
+      "screens": [4000, 3500, 2500],
+      "fuel": 2000,
+      "wallet_delta": 7000
+    },
+    {
+      "id": "demo-day-2",
+      "screens": [5000, 3000],
+      "fuel": 1500,
+      "wallet_delta": 6000
+    }
+  ]
+}
