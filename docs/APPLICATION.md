@@ -88,7 +88,7 @@ Post 5 already uses the public repo URL.
 ## Submit checklist
 
 - [x] `site/index.html` GitHub button href is the real repo URL
-- [ ] Repo is public and still has no `.env`, tokens, receipt photos, or real shifts
+- [x] Repo is public and has no `.env`, tokens, receipt photos, or real shifts
 - [ ] GitHub field = that repo URL
 - [ ] Links = the same URL. Pages URL only if the site is published
 - [ ] X handle filled in
